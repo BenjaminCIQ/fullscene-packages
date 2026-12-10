@@ -1,5 +1,5 @@
 Package: fullscene-box
-Version: 0.5.4
+Version: 0.5.5
 Architecture: arm64
 Maintainer: Fullscene <fullscene@invalid>
 Depends: nftables, systemd, passwd
@@ -9,6 +9,6 @@ Description: Fullscene home box
  The home box of the Fullscene video calling app: pairs the household's
  phones and keeps camera sign-ins locked on the box. Talks only to the
  home network, never to the internet.
-Filename: pool/fullscene-box_0.5.4_arm64.deb
-Size: 29072856
-SHA256: 148247b31250e94232fcba450f16468ed9997d03be95349550355a5751b1437a
+Filename: pool/fullscene-box_0.5.5_arm64.deb
+Size: 29073224
+SHA256: d064332fb1f9886638701410172d5a25e2d40a3b26a028445b486aeaa8140220
