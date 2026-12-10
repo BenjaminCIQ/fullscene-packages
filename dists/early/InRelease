@@ -5,16 +5,16 @@ Origin: Fullscene
 Label: Fullscene
 Suite: early
 Codename: early
-Date: Thu, 10 Dec 2026 15:24:45 +0000
+Date: Thu, 10 Dec 2026 15:36:55 +0000
 Architectures: arm64
 Components: main
 SHA256:
- fe42b02f7d1fa336e9a28298011d6f05350e96ee5640f6b6524a10b0958d3413 513 main/binary-arm64/Packages
+ 49d782f4fcac5cc3be6f937f5e97cba187401e51b37f6d939b908d22b820f8bb 513 main/binary-arm64/Packages
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTP4hLFpPKir+Vr8JigDEnL39hthAUCaxrEPQAKCRCgDEnL39ht
-hIvcAP9Y/VP+j7S4gcWfHVTgDRzDNn3rFneG5fz6m9yB6DhsvAD8CsT8v/9umGfk
-sLHenlMnrO2VA9BIqVCIgiYVGb/Yswg=
-=lmDU
+iHUEARYKAB0WIQTP4hLFpPKir+Vr8JigDEnL39hthAUCaxrHFwAKCRCgDEnL39ht
+hAVvAQCd6sw3ncjU+qHOv3ryImhQ4vqEHkS+SdhLgdFwynVnOQEA96C520ewXOI/
+gGHOg/p2Devk5HA32BirjBftVKMWsgE=
+=RhN3
 -----END PGP SIGNATURE-----

@@ -58,6 +58,7 @@ other updates are not touched. Packages are signed with the key whose fingerprin
 | `sudo fullscene-box claim --force` | Removes every paired phone, then shows a new code |
 | `sudo fullscene-box reset` | A new identity for the box; every phone must pair again |
 | `fullscene-box status` | Whether everything is running, whether an update waits, the next nightly update, and the address phones use |
+| `sudo fullscene-box update` | Updates now instead of waiting for the night, showing its progress. A new version starts as soon as no camera is in use |
 | `fullscene-box version` | The installed version |
 
 ## Removing
